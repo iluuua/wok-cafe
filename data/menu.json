@@ -1,0 +1,1109 @@
+[
+ {
+  "name": "Гречневая лапша с говядиной и овощами",
+  "category": "Вок",
+  "price": 616,
+  "desc": "",
+  "weight": "350 г",
+  "img": "assets/menu/grechnevaya-lapsha-s-govyadinoi-i-ovoschami.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3770794/f1dd061810b92b7bf8521aff0d001668/1440x1082"
+ },
+ {
+  "name": "Гречневая лапша с курицей",
+  "category": "Вок",
+  "price": 616,
+  "desc": "",
+  "weight": "310 г",
+  "img": "assets/menu/grechnevaya-lapsha-s-kuritsei.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3504598/8c85c1fd73a84283f6022c0e54eaf688/1440x1082"
+ },
+ {
+  "name": "Лапша удон с курицей и овощами",
+  "category": "Вок",
+  "price": 616,
+  "desc": "",
+  "weight": "390 г",
+  "img": "assets/menu/lapsha-udon-s-kuritsei-i-ovoschami.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/2750126/cae9497d6224014c5f329a683cf2c5ad/1440x1082"
+ },
+ {
+  "name": "Лапша удон с овощами и грибами",
+  "category": "Вок",
+  "price": 539,
+  "desc": "",
+  "weight": "330 г",
+  "img": "assets/menu/lapsha-udon-s-ovoschami-i-gribami.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3709189/5fcb1eaea478479ebfe16a0815e521a1/1440x1082"
+ },
+ {
+  "name": "Лапша удон с уткой и овощами",
+  "category": "Вок",
+  "price": 649,
+  "desc": "",
+  "weight": "380 г",
+  "img": "assets/menu/lapsha-udon-s-utkoi-i-ovoschami.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3596693/048231816ac8412eeee16e01041e3b00/1440x1082"
+ },
+ {
+  "name": "Рис с говядиной и овощами",
+  "category": "Вок",
+  "price": 616,
+  "desc": "",
+  "weight": "380 г",
+  "img": "assets/menu/ris-s-govyadinoi-i-ovoschami.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3337779/a185c0a2da38e0ae654e25955efd287d/1440x1082"
+ },
+ {
+  "name": "Рис с грибами и овощами",
+  "category": "Вок",
+  "price": 539,
+  "desc": "",
+  "weight": "320 г",
+  "img": "assets/menu/ris-s-gribami-i-ovoschami.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3595156/38f88c8a6a6842aaaf3da985b64f168f/1440x1082"
+ },
+ {
+  "name": "Рис с курицей и креветками",
+  "category": "Вок",
+  "price": 803,
+  "desc": "",
+  "weight": "370 г",
+  "img": "assets/menu/ris-s-kuritsei-i-krevetkami.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3529908/bbdb9819afa51a1cee232f99fa54b69c/1440x1082"
+ },
+ {
+  "name": "Стеклянная лапша с говядиной и овощами с соевым соусом",
+  "category": "Вок",
+  "price": 616,
+  "desc": "",
+  "weight": "260 г",
+  "img": "assets/menu/steklyannaya-lapsha-s-govyadinoi-i-ovoschami-s-soevym-sousom.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3805363/65abf29c6822e09836d89b65adff873f/1440x1082"
+ },
+ {
+  "name": "Стеклянная лапша с курицей и овощами с соевым соусом",
+  "category": "Вок",
+  "price": 616,
+  "desc": "",
+  "weight": "230 г",
+  "img": "assets/menu/steklyannaya-lapsha-s-kuritsei-i-ovoschami-s-soevym-sousom.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3807631/051f82eaf3decfbd16180a5ea193134e/1440x1082"
+ },
+ {
+  "name": "Стеклянная лапша с морепродуктами",
+  "category": "Вок",
+  "price": 858,
+  "desc": "",
+  "weight": "390 г",
+  "img": "assets/menu/steklyannaya-lapsha-s-moreproduktami.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3583862/6e38a6ff1bac5f14c51c6b8345afa6c1/1440x1082"
+ },
+ {
+  "name": "Стеклянная лапша с уткой",
+  "category": "Вок",
+  "price": 649,
+  "desc": "",
+  "weight": "360 г",
+  "img": "assets/menu/steklyannaya-lapsha-s-utkoi.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3813301/86a6760884b12aecfc330c9467f33345/1440x1082"
+ },
+ {
+  "name": "Гречневая лапша с грибами",
+  "category": "Вок",
+  "price": 572,
+  "desc": "",
+  "weight": "300 г",
+  "img": null,
+  "img_src": null
+ },
+ {
+  "name": "Лапша Удон с грибами",
+  "category": "Вок",
+  "price": 572,
+  "desc": "",
+  "weight": "300 г",
+  "img": null,
+  "img_src": null
+ },
+ {
+  "name": "Рис с грибами",
+  "category": "Вок",
+  "price": 572,
+  "desc": "",
+  "weight": "300 г",
+  "img": null,
+  "img_src": null
+ },
+ {
+  "name": "Борщ с говядиной",
+  "category": "Супы",
+  "price": 429,
+  "desc": "",
+  "weight": "280 мл",
+  "img": "assets/menu/borsch-s-govyadinoi.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3525402/0d1aede255d4b85000a2c2c8251b85ef/1440x1082"
+ },
+ {
+  "name": "Домашняя лапша с курочкой",
+  "category": "Супы",
+  "price": 407,
+  "desc": "",
+  "weight": "250 мл",
+  "img": "assets/menu/domashnyaya-lapsha-s-kurochkoi.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3439767/be40f128298624706f0c8e99247fd6bb/1440x1082"
+ },
+ {
+  "name": "Рамен с курицей",
+  "category": "Супы",
+  "price": 616,
+  "desc": "",
+  "weight": "400 мл",
+  "img": "assets/menu/ramen-s-kuritsei.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/17770654/18663e1b3aab4595952186aff0bf06b3/1440x1082"
+ },
+ {
+  "name": "Том Ям с морепродуктами",
+  "category": "Супы",
+  "price": 737,
+  "desc": "",
+  "weight": "260 мл",
+  "img": "assets/menu/tom-yam-s-moreproduktami.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3512182/75045815792f06df485ef96c572366d9/1440x1082"
+ },
+ {
+  "name": "Винегрет с малосольной селедочкой",
+  "category": "Салаты",
+  "price": 649,
+  "desc": "",
+  "weight": "300 г",
+  "img": "assets/menu/vinegret-s-malosolnoi-seledochkoi.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3538649/a2b4de51b97bd71a9ead957d90ee5c6a/1440x1082"
+ },
+ {
+  "name": "Греческий салат",
+  "category": "Салаты",
+  "price": 561,
+  "desc": "",
+  "weight": "260 г",
+  "img": "assets/menu/grecheskii-salat.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3581687/6f7afc1f81b1443b6a87d8f9ee949208/1440x1082"
+ },
+ {
+  "name": "Кайсо салат",
+  "category": "Салаты",
+  "price": 473,
+  "desc": "Маринованные водоросли. Подаётся с ореховым соусом",
+  "weight": "150 г",
+  "img": "assets/menu/kaiso-salat.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3798638/dc43b8e196743699c0ffd5b2853e49f6/1440x1082"
+ },
+ {
+  "name": "Летний салат",
+  "category": "Салаты",
+  "price": 385,
+  "desc": "",
+  "weight": "250 г",
+  "img": "assets/menu/letnii-salat.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3436037/51c80ec85d428915fba53b61981f1c50/1440x1082"
+ },
+ {
+  "name": "Салат Нисуаз с тунцом гриль и артишоками",
+  "category": "Салаты",
+  "price": 825,
+  "desc": "",
+  "weight": "265 г",
+  "img": "assets/menu/salat-nisuaz-s-tuntsom-gril-i-artishokami.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/15282095/27caef2827e14cb78bf2fe71f22106b7/1440x1082"
+ },
+ {
+  "name": "Салат Цезарь с креветками в соевым соусе с чесноком",
+  "category": "Салаты",
+  "price": 979,
+  "desc": "",
+  "weight": "240 г",
+  "img": "assets/menu/salat-tsezar-s-krevetkami-v-soevym-souse-s-chesnokom.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3439028/8017de3241454ced8e4dfa98f4b876b9/1440x1082"
+ },
+ {
+  "name": "Салат Цезарь с сочной курочкой гриль",
+  "category": "Салаты",
+  "price": 737,
+  "desc": "",
+  "weight": "220 г",
+  "img": "assets/menu/salat-tsezar-s-sochnoi-kurochkoi-gril.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/15282095/a74c0bae1b0f4e6986c137041b37a1fa/1440x1082"
+ },
+ {
+  "name": "Салат с ломтиками говядины и хрустящими овощами wok",
+  "category": "Салаты",
+  "price": 759,
+  "desc": "",
+  "weight": "220 г",
+  "img": "assets/menu/salat-s-lomtikami-govyadiny-i-hrustyaschimi-ovoschami-wok.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3512182/5b4c857d0bec3435a0ee61ba39b2d84a/1440x1082"
+ },
+ {
+  "name": "Салат с морепродуктами Wok",
+  "category": "Салаты",
+  "price": 935,
+  "desc": "",
+  "weight": "260 г",
+  "img": "assets/menu/salat-s-moreproduktami-wok.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3502800/30efdcf4279e58947e48ac5e4af4b280/1440x1082"
+ },
+ {
+  "name": "Тёплый салат из баклажана темпура с помидорами",
+  "category": "Салаты",
+  "price": 671,
+  "desc": "",
+  "weight": "260 г",
+  "img": "assets/menu/teplyi-salat-iz-baklazhana-tempura-s-pomidorami.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/2394388/7f173f6b520436104734a85ae7530918/1440x1082"
+ },
+ {
+  "name": "Тёплый салат с баклажанами темпура, креветками и кальмарами",
+  "category": "Салаты",
+  "price": 825,
+  "desc": "",
+  "weight": "230 г",
+  "img": "assets/menu/teplyi-salat-s-baklazhanami-tempura-krevetkami-i-kalmarami.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/2394388/fe2f76ee79bb4137952a83da0840cf86/1440x1082"
+ },
+ {
+  "name": "Фермерская страчателла с соусом песто и помидорами черри",
+  "category": "Салаты",
+  "price": 737,
+  "desc": "",
+  "weight": "230 г",
+  "img": "assets/menu/fermerskaya-strachatella-s-sousom-pesto-i-pomidorami-cherri.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3593277/e6be360554684017b264429229f608f2/1440x1082"
+ },
+ {
+  "name": "Баклажан, запечённый с помидором и сыром",
+  "category": "Закуски",
+  "price": 506,
+  "desc": "",
+  "weight": "200 г",
+  "img": "assets/menu/baklazhan-zapechennyi-s-pomidorom-i-syrom.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3559865/14faab0f50b447cab589220327a064b9/1440x1082"
+ },
+ {
+  "name": "Брускетты с помидором и зеленью",
+  "category": "Закуски",
+  "price": 418,
+  "desc": "",
+  "weight": "200 г",
+  "img": "assets/menu/brusketty-s-pomidorom-i-zelenyu.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3534679/78bc0685151ed3a88e4ff0b0492d3d6d/1440x1082"
+ },
+ {
+  "name": "Брускетты с ростбифом и запеченным баклажаном",
+  "category": "Закуски",
+  "price": 748,
+  "desc": "",
+  "weight": "200 г",
+  "img": "assets/menu/brusketty-s-rostbifom-i-zapechennym-baklazhanom.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3521394/713a3a9d42ab20c34a20623f135b65d9/1440x1082"
+ },
+ {
+  "name": "Брускетты со слабосоленым лососем и зеленью",
+  "category": "Закуски",
+  "price": 715,
+  "desc": "",
+  "weight": "200 г",
+  "img": "assets/menu/brusketty-so-slabosolenym-lososem-i-zelenyu.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3547279/950cbff1433512056314e556cd7901c0/1440x1082"
+ },
+ {
+  "name": "Гренки из ржаного хлеба с горячим сыром к пиву",
+  "category": "Закуски",
+  "price": 418,
+  "desc": "",
+  "weight": "180 г",
+  "img": "assets/menu/grenki-iz-rzhanogo-hleba-s-goryachim-syrom-k-pivu.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3550919/5de2da7ab4d77d7fb14ab8add223e07c/1440x1082"
+ },
+ {
+  "name": "Паштет из куриной печени с гренками",
+  "category": "Закуски",
+  "price": 473,
+  "desc": "",
+  "weight": "170 г",
+  "img": "assets/menu/pashtet-iz-kurinoi-pecheni-s-grenkami.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3547279/6d9487396e5625182fd2d816f27d9361/1440x1082"
+ },
+ {
+  "name": "Селедочка с отварной картошечкой",
+  "category": "Закуски",
+  "price": 583,
+  "desc": "",
+  "weight": "250 г",
+  "img": "assets/menu/seledochka-s-otvarnoi-kartoshechkoi.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3502800/cab05313b62956213f6779037033f84c/1440x1082"
+ },
+ {
+  "name": "Сельдеброды",
+  "category": "Закуски",
+  "price": 528,
+  "desc": "",
+  "weight": "160 г",
+  "img": "assets/menu/seldebrody.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3806466/90ae65aa5572f7bb8bd21e01e0dd2b7b/1440x1082"
+ },
+ {
+  "name": "Слабосоленый лосось",
+  "category": "Закуски",
+  "price": 1000,
+  "desc": "",
+  "weight": "130 г",
+  "img": "assets/menu/slabosolenyi-losos.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3502728/271b548efd27401e9f5a8bb9c60924fc/1440x1082"
+ },
+ {
+  "name": "Сырные палочки",
+  "category": "Закуски",
+  "price": 528,
+  "desc": "",
+  "weight": "230 г",
+  "img": "assets/menu/syrnye-palochki.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3790679/40e62a591d6af028b975699b9092815c/1440x1082"
+ },
+ {
+  "name": "Брускетты с угрем",
+  "category": "Закуски",
+  "price": 616,
+  "desc": "",
+  "weight": "130 г",
+  "img": null,
+  "img_src": null
+ },
+ {
+  "name": "Мусс из баклажанов",
+  "category": "Закуски",
+  "price": 561,
+  "desc": "",
+  "weight": "220 г",
+  "img": null,
+  "img_src": null
+ },
+ {
+  "name": "Горячие роллы Цезарь с курицей",
+  "category": "Роллы",
+  "price": 649,
+  "desc": "",
+  "weight": "230 г",
+  "img": "assets/menu/goryachie-rolly-tsezar-s-kuritsei.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/2796335/5199dce7ae7c6d16e2255e30676aaafb/1440x1082"
+ },
+ {
+  "name": "Горячие роллы с лососем",
+  "category": "Роллы",
+  "price": 759,
+  "desc": "",
+  "weight": "220 г",
+  "img": "assets/menu/goryachie-rolly-s-lososem.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3702558/d04557fc5b74bb1e23d6ee243bd2901a/1440x1082"
+ },
+ {
+  "name": "Роллы Калифорния с лососем",
+  "category": "Роллы",
+  "price": 759,
+  "desc": "",
+  "weight": "200 г",
+  "img": "assets/menu/rolly-kaliforniya-s-lososem.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3538649/f5163ca4388df2fae1e5e4d82a4fc9c8/1440x1082"
+ },
+ {
+  "name": "Роллы Калифорния со снежным крабом",
+  "category": "Роллы",
+  "price": 715,
+  "desc": "",
+  "weight": "215 г",
+  "img": "assets/menu/rolly-kaliforniya-so-snezhnym-krabom.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3506707/6ea62caa860d4c30a500e50ddedf5b86/1440x1082"
+ },
+ {
+  "name": "Роллы с креветкой",
+  "category": "Роллы",
+  "price": 748,
+  "desc": "",
+  "weight": "220 г",
+  "img": "assets/menu/rolly-s-krevetkoi.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3507285/6d2b2a43b6143c73f6d2b14c84ff6951/1440x1082"
+ },
+ {
+  "name": "Роллы с лососем",
+  "category": "Роллы",
+  "price": 781,
+  "desc": "",
+  "weight": "230 г",
+  "img": "assets/menu/rolly-s-lososem.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3593277/7f7db55514734d93276dbf88a08ae107/1440x1082"
+ },
+ {
+  "name": "Роллы с тартаром из лосося и хрустящей темпурой",
+  "category": "Роллы",
+  "price": 781,
+  "desc": "",
+  "weight": "200 г",
+  "img": "assets/menu/rolly-s-tartarom-iz-lososya-i-hrustyaschei-tempuroi.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/2794391/a6feb9a6b9d412ebad202c1a25bc5aa0/1440x1082"
+ },
+ {
+  "name": "Роллы с тунцом",
+  "category": "Роллы",
+  "price": 715,
+  "desc": "",
+  "weight": "210 г",
+  "img": "assets/menu/rolly-s-tuntsom.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3528150/2bb3ba86018f4a8ac5403fb025281902/1440x1082"
+ },
+ {
+  "name": "Роллы с угрем",
+  "category": "Роллы",
+  "price": 836,
+  "desc": "",
+  "weight": "205 г",
+  "img": "assets/menu/rolly-s-ugrem.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3808326/326eca56d43f429cb8e0a7f065a224a6/1440x1082"
+ },
+ {
+  "name": "Сет Королевский",
+  "category": "Роллы",
+  "price": 3520,
+  "desc": "Гункан лосось, Гункан тунец, Гункан чука, роллы с лососем, Маки с лососем и тунцом, роллы с угрем, роллы Калифорния снежный краб, суши Креветка, суши Лосось",
+  "weight": "1 040 г",
+  "img": "assets/menu/set-korolevskii.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3472725/c95be45bab28451d8cdd98b191e5e9e3/1440x1082"
+ },
+ {
+  "name": "Спринг роллы с лососем",
+  "category": "Роллы",
+  "price": 715,
+  "desc": "",
+  "weight": "210 г",
+  "img": "assets/menu/spring-rolly-s-lososem.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3581687/6a17a8cfc4a44da1804dbfa2ed309a3d/1440x1082"
+ },
+ {
+  "name": "Спринг роллы с тунцом",
+  "category": "Роллы",
+  "price": 715,
+  "desc": "",
+  "weight": "210 г",
+  "img": "assets/menu/spring-rolly-s-tuntsom.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3749380/f64f98f387b84c79a9e5ac8d06939fd2/1440x1082"
+ },
+ {
+  "name": "Гункан с лососем",
+  "category": "Суши",
+  "price": 286,
+  "desc": "",
+  "weight": "45 г",
+  "img": "assets/menu/gunkan-s-lososem.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3725642/80ab85d92a85bb4169af65d7930f6aa4/1440x1082"
+ },
+ {
+  "name": "Гункан с тунцом",
+  "category": "Суши",
+  "price": 286,
+  "desc": "",
+  "weight": "45 г",
+  "img": "assets/menu/gunkan-s-tuntsom.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3770794/97cfe5f645f4e11670a18d8c7dceef41/1440x1082"
+ },
+ {
+  "name": "Нигири с креветкой",
+  "category": "Суши",
+  "price": 242,
+  "desc": "",
+  "weight": "50 г",
+  "img": "assets/menu/nigiri-s-krevetkoi.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3569651/6c1fbf325f68de32caa52cc3e4fac6a9/1440x1082"
+ },
+ {
+  "name": "Нигири с лососем",
+  "category": "Суши",
+  "price": 242,
+  "desc": "",
+  "weight": "50 г",
+  "img": "assets/menu/nigiri-s-lososem.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/2353725/ef8685bf71e29e6d2281282db96d6c0f/1440x1082"
+ },
+ {
+  "name": "Нигири с тунцом",
+  "category": "Суши",
+  "price": 242,
+  "desc": "",
+  "weight": "50 г",
+  "img": "assets/menu/nigiri-s-tuntsom.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3191933/3ba8a5123a92f85ba478fa92d226d255/1440x1082"
+ },
+ {
+  "name": "Гункан с угрем",
+  "category": "Суши",
+  "price": 286,
+  "desc": "",
+  "weight": "50 г",
+  "img": null,
+  "img_src": null
+ },
+ {
+  "name": "Гункан с чукой",
+  "category": "Суши",
+  "price": 275,
+  "desc": "",
+  "weight": "50 г",
+  "img": null,
+  "img_src": null
+ },
+ {
+  "name": "Гункан со снежным крабом",
+  "category": "Суши",
+  "price": 220,
+  "desc": "",
+  "weight": "50 г",
+  "img": null,
+  "img_src": null
+ },
+ {
+  "name": "Нигири с угрем",
+  "category": "Суши",
+  "price": 286,
+  "desc": "",
+  "weight": "50 г",
+  "img": null,
+  "img_src": null
+ },
+ {
+  "name": "Сет из гунканов",
+  "category": "Суши",
+  "price": 1100,
+  "desc": "Гункан Лосось, гункан Тунец, гункан с угрем, гункан с чукой, гункан со снежным крабом",
+  "weight": "270 г",
+  "img": null,
+  "img_src": null
+ },
+ {
+  "name": "Маки с авокадо",
+  "category": "Маки",
+  "price": 308,
+  "desc": "",
+  "weight": "110 г",
+  "img": "assets/menu/maki-s-avokado.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3378693/fa22d86ae0383e533d9a91c4808712a4/1440x1082"
+ },
+ {
+  "name": "Маки с креветкой",
+  "category": "Маки",
+  "price": 418,
+  "desc": "",
+  "weight": "110 г",
+  "img": "assets/menu/maki-s-krevetkoi.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/1380298/d20df83024982f1b59746359009b9cc6/1440x1082"
+ },
+ {
+  "name": "Маки с лососем",
+  "category": "Маки",
+  "price": 407,
+  "desc": "",
+  "weight": "110 г",
+  "img": "assets/menu/maki-s-lososem.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3531870/33556a94d978fe0503e29e3deb536707/1440x1082"
+ },
+ {
+  "name": "Маки с огурцом",
+  "category": "Маки",
+  "price": 286,
+  "desc": "",
+  "weight": "110 г",
+  "img": "assets/menu/maki-s-ogurtsom.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3378693/fa22d86ae0383e533d9a91c4808712a4/1440x1082"
+ },
+ {
+  "name": "Маки с тунцом",
+  "category": "Маки",
+  "price": 385,
+  "desc": "",
+  "weight": "110 г",
+  "img": "assets/menu/maki-s-tuntsom.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/2806911/3675efc28b9ea0dc673de2cdb323ed63/1440x1082"
+ },
+ {
+  "name": "Маки лосось, тунец",
+  "category": "Маки",
+  "price": 605,
+  "desc": "",
+  "weight": "200 г",
+  "img": null,
+  "img_src": null
+ },
+ {
+  "name": "Пицца Ветчина и грибы",
+  "category": "Пицца и фокачча",
+  "price": 715,
+  "desc": "",
+  "weight": "500 г",
+  "img": "assets/menu/pitstsa-vetchina-i-griby.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/2783965/616d94000204496b9d75d5a478266692/1440x1082"
+ },
+ {
+  "name": "Пицца Мясная",
+  "category": "Пицца и фокачча",
+  "price": 1056,
+  "desc": "",
+  "weight": "500 г",
+  "img": "assets/menu/pitstsa-myasnaya.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3583862/a145e5abad154fd998ce0b93a5d736bf/1440x1082"
+ },
+ {
+  "name": "Пицца Пепперони",
+  "category": "Пицца и фокачча",
+  "price": 759,
+  "desc": "",
+  "weight": "480 г",
+  "img": "assets/menu/pitstsa-pepperoni.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3378693/0c0269920369ecfef8c71b65448bb66b/1440x1082"
+ },
+ {
+  "name": "Пицца маргарита",
+  "category": "Пицца и фокачча",
+  "price": 693,
+  "desc": "",
+  "weight": "500 г",
+  "img": "assets/menu/pitstsa-margarita.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3808326/4e05ebc32cd5d2f9338bda73ee05baa1/1440x1082"
+ },
+ {
+  "name": "Пицца с грибами",
+  "category": "Пицца и фокачча",
+  "price": 693,
+  "desc": "",
+  "weight": "500 г",
+  "img": "assets/menu/pitstsa-s-gribami.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3585205/c34a0ec2cd784d2bb5cc5f57541c3525/1440x1082"
+ },
+ {
+  "name": "Пицца с фермерской страчателлой, помидорами Черри и ветчиной",
+  "category": "Пицца и фокачча",
+  "price": 825,
+  "desc": "",
+  "weight": "520 г",
+  "img": "assets/menu/pitstsa-s-fermerskoi-strachatelloi-pomidorami-cherri-i-vetch.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3378693/45fe8e61f19217dbac89d105a26d037c/1440x1082"
+ },
+ {
+  "name": "Пицца четыре сыра",
+  "category": "Пицца и фокачча",
+  "price": 759,
+  "desc": "",
+  "weight": "500 г",
+  "img": "assets/menu/pitstsa-chetyre-syra.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3528285/ad3799887764ea2b3b6f358a6a1e1c34/1440x1082"
+ },
+ {
+  "name": "Фокачча",
+  "category": "Пицца и фокачча",
+  "price": 176,
+  "desc": "",
+  "weight": "270 г",
+  "img": "assets/menu/fokachcha.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3490902/7b8bce9f9b7c787b3c166f98cf167029/1440x1082"
+ },
+ {
+  "name": "Фокачча с розмарином и чесноком",
+  "category": "Пицца и фокачча",
+  "price": 209,
+  "desc": "",
+  "weight": "270 г",
+  "img": "assets/menu/fokachcha-s-rozmarinom-i-chesnokom.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3439767/2fde786b3d7ea66c77f857ab49d9d6ce/1440x1082"
+ },
+ {
+  "name": "Фокачча с сыром",
+  "category": "Пицца и фокачча",
+  "price": 209,
+  "desc": "",
+  "weight": "270 г",
+  "img": "assets/menu/fokachcha-s-syrom.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3682162/2a6684afccc82ef1297fb225134fe7ae/1440x1082"
+ },
+ {
+  "name": "Фокачча с фермерской страчателлой и томатами",
+  "category": "Пицца и фокачча",
+  "price": 836,
+  "desc": "",
+  "weight": "470 г",
+  "img": "assets/menu/fokachcha-s-fermerskoi-strachatelloi-i-tomatami.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3807432/719daf8ada22cfeec25e82a5a5965c1c/1440x1082"
+ },
+ {
+  "name": "Баклажан запечённый",
+  "category": "Шашлык",
+  "price": 220,
+  "desc": "",
+  "weight": "100 г",
+  "img": "assets/menu/baklazhan-zapechennyi.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3806023/dc3760017da3402198ecccb1478da180/1440x1082"
+ },
+ {
+  "name": "Люля из баранины",
+  "category": "Шашлык",
+  "price": 781,
+  "desc": "",
+  "weight": "150 г",
+  "img": "assets/menu/lyulya-iz-baraniny.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3514991/4c9dd05d23c5cfcda5bba37192a0da9b/1440x1082"
+ },
+ {
+  "name": "Овощи гриль на углях",
+  "category": "Шашлык",
+  "price": 506,
+  "desc": "",
+  "weight": "330 г",
+  "img": "assets/menu/ovoschi-gril-na-uglyah.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3784951/1690f9adce2f335280f635c3d9f910e8/1440x1082"
+ },
+ {
+  "name": "Перец болгарский запеченный",
+  "category": "Шашлык",
+  "price": 198,
+  "desc": "Перец, приготовленный на углях, с добавлением сливочного масла",
+  "weight": "100 г",
+  "img": "assets/menu/perets-bolgarskii-zapechennyi.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3772784/95a40004a7c149d2bd084f4fb8087fa2/1440x1082"
+ },
+ {
+  "name": "Помидор запеченный",
+  "category": "Шашлык",
+  "price": 176,
+  "desc": "Помидор приготовленный на углях с добавлением сливочного масла",
+  "weight": "100 г",
+  "img": "assets/menu/pomidor-zapechennyi.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3502728/0d4a767dffb544cdb6fe47503b4905cd/1440x1082"
+ },
+ {
+  "name": "Стейк из лосося",
+  "category": "Шашлык",
+  "price": 1815,
+  "desc": "",
+  "weight": "150 г",
+  "img": "assets/menu/steik-iz-lososya.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3596693/8317501716efd0eb355551cd8e10b1c5/1440x1082"
+ },
+ {
+  "name": "Стейк из тунца",
+  "category": "Шашлык",
+  "price": 1045,
+  "desc": "Тунец, соус айоли",
+  "weight": "100 г",
+  "img": "assets/menu/steik-iz-tuntsa.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3504598/39967c7ddbcc4f39818d7a44ffe7cd64/1440x1082"
+ },
+ {
+  "name": "Стейк филе миньон",
+  "category": "Шашлык",
+  "price": 1925,
+  "desc": "",
+  "weight": "120 г",
+  "img": "assets/menu/steik-file-minon.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3401132/452991529b5e429b8c6f3d115320b5fd/1440x1082"
+ },
+ {
+  "name": "Шашлык из cвинoй шеи",
+  "category": "Шашлык",
+  "price": 385,
+  "desc": "Шашлык из cвинoй шеи. Подаётся с лавашом, маринованным луком",
+  "weight": "100 г",
+  "img": "assets/menu/shashlyk-iz-cvinoi-shei.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3518584/9c596b3cac40adecce7e948f0d60a1d9/1440x1082"
+ },
+ {
+  "name": "Шашлык из бараньей корейки",
+  "category": "Шашлык",
+  "price": 737,
+  "desc": "Шашлык из баранины (корейка). Подаётся с лавашом, маринованным луком",
+  "weight": "100 г",
+  "img": "assets/menu/shashlyk-iz-baranei-koreiki.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3772784/76528cf0e84b508994a7e7d4e495ee0f/1440x1082"
+ },
+ {
+  "name": "Шашлык из куриной грудки",
+  "category": "Шашлык",
+  "price": 341,
+  "desc": "",
+  "weight": "100 г",
+  "img": "assets/menu/shashlyk-iz-kurinoi-grudki.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3790679/578fb6b66a75ca2e2fd9958905a58ec6/1440x1082"
+ },
+ {
+  "name": "Свиные ребра",
+  "category": "Шашлык",
+  "price": 682,
+  "desc": "",
+  "weight": "200 г",
+  "img": null,
+  "img_src": null
+ },
+ {
+  "name": "Куриная грудка на гриле с овощами Wok",
+  "category": "Блюда на гриле",
+  "price": 781,
+  "desc": "",
+  "weight": "250 г",
+  "img": "assets/menu/kurinaya-grudka-na-grile-s-ovoschami-wok.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3595513/c91eff93dd7e5411baf37520df0de411/1440x1082"
+ },
+ {
+  "name": "Стейк из лосося с овощами Wok",
+  "category": "Блюда на гриле",
+  "price": 1815,
+  "desc": "",
+  "weight": "350 г",
+  "img": "assets/menu/steik-iz-lososya-s-ovoschami-wok.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3772784/157f0ccabfbe8745273dce68dcdf5696/1440x1082"
+ },
+ {
+  "name": "Бургер с тартаром из тунца и страчателлой",
+  "category": "Горячие блюда",
+  "price": 759,
+  "desc": "",
+  "weight": "200 г",
+  "img": "assets/menu/burger-s-tartarom-iz-tuntsa-i-strachatelloi.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3531870/796de92354dc4abebcb9511d89319acf/1440x1082"
+ },
+ {
+  "name": "Гирос с курицей",
+  "category": "Горячие блюда",
+  "price": 715,
+  "desc": "",
+  "weight": "220 г",
+  "img": "assets/menu/giros-s-kuritsei.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3436037/9e6399cb709748fa924896813171fdd4/1440x1082"
+ },
+ {
+  "name": "Гирос со свининой",
+  "category": "Горячие блюда",
+  "price": 715,
+  "desc": "",
+  "weight": "220 г",
+  "img": "assets/menu/giros-so-svininoi.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3538649/c144f4b25d8349de91f6024d5d4914b9/1440x1082"
+ },
+ {
+  "name": "Жареные куриные крылышки в кисло-сладком соусе",
+  "category": "Горячие блюда",
+  "price": 539,
+  "desc": "",
+  "weight": "250 г",
+  "img": "assets/menu/zharenye-kurinye-krylyshki-v-kislo-sladkom-souse.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/15252145/fe707ab796c14e06a060de80b61308a9/1440x1082"
+ },
+ {
+  "name": "Жареный судак с грибным гарниром и сливочным соусом",
+  "category": "Горячие блюда",
+  "price": 1012,
+  "desc": "",
+  "weight": "200 г",
+  "img": "assets/menu/zharenyi-sudak-s-gribnym-garnirom-i-slivochnym-sousom.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3507285/20a4269421d79962370000cc04a66bc9/1440x1082"
+ },
+ {
+  "name": "Запечённые свиные ребра в соусе терияки",
+  "category": "Горячие блюда",
+  "price": 825,
+  "desc": "",
+  "weight": "220 г",
+  "img": "assets/menu/zapechennye-svinye-rebra-v-souse-teriyaki.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/15282095/61582d9b0dbe483893e98e8e5d45d619/1440x1082"
+ },
+ {
+  "name": "Котлеты Лосось и снежный краб",
+  "category": "Горячие блюда",
+  "price": 858,
+  "desc": "",
+  "weight": "280 г",
+  "img": "assets/menu/kotlety-losos-i-snezhnyi-krab.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3798638/92cf616162ea44cab721a7c53a8a88eb/1440x1082"
+ },
+ {
+  "name": "Котлеты из баранины",
+  "category": "Горячие блюда",
+  "price": 946,
+  "desc": "Картофельное пюре, котлета из баранины, салат из помидоров и огурцов",
+  "weight": "150 г",
+  "img": "assets/menu/kotlety-iz-baraniny.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3725642/2e4fe466c3b0218ad38714da654c03ac/1440x1082"
+ },
+ {
+  "name": "Овсяная каша на коровьем молоке",
+  "category": "Завтрак",
+  "price": 230,
+  "desc": "",
+  "weight": "260 г",
+  "img": "assets/menu/ovsyanaya-kasha-na-korovem-moloke.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3813301/cbfdbca5cd4e4a74af16920b0af7dbc7/1440x1082"
+ },
+ {
+  "name": "Овсяная каша на растительном кокосовом молоке",
+  "category": "Завтрак",
+  "price": 407,
+  "desc": "",
+  "weight": "260 г",
+  "img": "assets/menu/ovsyanaya-kasha-na-rastitelnom-kokosovom-moloke.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3749380/bd937ea198e74ee7abf5d0f1ace13a40/1440x1082"
+ },
+ {
+  "name": "Сырники",
+  "category": "Завтрак",
+  "price": 418,
+  "desc": "",
+  "weight": "100 г",
+  "img": "assets/menu/syrniki.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3569651/ebb538f3c0c5f43fb1c467d9643e2560/1440x1082"
+ },
+ {
+  "name": "Омлет с сыром",
+  "category": "Завтрак",
+  "price": 341,
+  "desc": "Классический омлет с сыром",
+  "weight": "120 г",
+  "img": null,
+  "img_src": null
+ },
+ {
+  "name": "Куриные котлетки по-домашнему",
+  "category": "Детское меню",
+  "price": 693,
+  "desc": "",
+  "weight": "270 г",
+  "img": "assets/menu/kurinye-kotletki-po-domashnemu.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3583862/4c61c1b0b330468a8e10df286ad318ac/1440x1082"
+ },
+ {
+  "name": "Бургер с говяжей котлеткой",
+  "category": "Детское меню",
+  "price": 418,
+  "desc": "",
+  "weight": "200 г",
+  "img": null,
+  "img_src": null
+ },
+ {
+  "name": "Бургер с куриной котлетой",
+  "category": "Детское меню",
+  "price": 418,
+  "desc": "",
+  "weight": "200 г",
+  "img": null,
+  "img_src": null
+ },
+ {
+  "name": "Домашние пельмешки",
+  "category": "Детское меню",
+  "price": 418,
+  "desc": "",
+  "weight": "150 г",
+  "img": null,
+  "img_src": null
+ },
+ {
+  "name": "Ленивые вареники с соусом",
+  "category": "Детское меню",
+  "price": 451,
+  "desc": "",
+  "weight": "200 г",
+  "img": null,
+  "img_src": null
+ },
+ {
+  "name": "Наггетсы из курочки",
+  "category": "Детское меню",
+  "price": 385,
+  "desc": "",
+  "weight": "120 г",
+  "img": null,
+  "img_src": null
+ },
+ {
+  "name": "Спагетти с сыром",
+  "category": "Детское меню",
+  "price": 396,
+  "desc": "",
+  "weight": "200 г",
+  "img": null,
+  "img_src": null
+ },
+ {
+  "name": "Банановый торт Баноффи",
+  "category": "Десерты",
+  "price": 429,
+  "desc": "",
+  "weight": "130 г",
+  "img": "assets/menu/bananovyi-tort-banoffi.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3770794/7df3295045471cabf813c0e6104ec648/1440x1082"
+ },
+ {
+  "name": "Торт наполеон по-домашнему",
+  "category": "Десерты",
+  "price": 418,
+  "desc": "",
+  "weight": "130 г",
+  "img": "assets/menu/tort-napoleon-po-domashnemu.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3596693/cd7c349e6890cd3d6b19e7488d029ca6/1440x1082"
+ },
+ {
+  "name": "Чизкейк",
+  "category": "Десерты",
+  "price": 407,
+  "desc": "",
+  "weight": "120 г",
+  "img": "assets/menu/chizkeik.jpg",
+  "img_src": "https://avatars.mds.yandex.net/get-eda/3770794/7cb60197a2244518bbe70359f84a4244/1440x1082"
+ },
+ {
+  "name": "Аджика",
+  "category": "Соусы",
+  "price": 55,
+  "desc": "",
+  "weight": "50 г",
+  "img": null,
+  "img_src": null
+ },
+ {
+  "name": "Айоли",
+  "category": "Соусы",
+  "price": 55,
+  "desc": "Белый соус",
+  "weight": "50 г",
+  "img": null,
+  "img_src": null
+ },
+ {
+  "name": "Горчичный соус",
+  "category": "Соусы",
+  "price": 77,
+  "desc": "",
+  "weight": "50 г",
+  "img": null,
+  "img_src": null
+ },
+ {
+  "name": "Сметана",
+  "category": "Соусы",
+  "price": 77,
+  "desc": "",
+  "weight": "50 г",
+  "img": null,
+  "img_src": null
+ },
+ {
+  "name": "Сырный соус",
+  "category": "Соусы",
+  "price": 66,
+  "desc": "",
+  "weight": "50 г",
+  "img": null,
+  "img_src": null
+ }
+]
