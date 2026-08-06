@@ -154,8 +154,8 @@ h2{font-size:clamp(28px,4vw,40px);margin-bottom:10px}
   .gallery img:nth-child(n){grid-row:auto}
 }
 @media (max-width:760px){
-  .nav{position:fixed;inset:72px 0 auto 0;background:#fff;flex-direction:column;padding:18px 24px 24px;gap:16px;border-bottom:1px solid var(--line);transform:translateY(-130%);transition:.25s;box-shadow:var(--shadow)}
-  .nav.is-open{transform:none}
+  .nav{position:fixed;inset:72px 0 auto 0;background:#fff;flex-direction:column;padding:18px 24px 24px;gap:16px;border-bottom:1px solid var(--line);transform:translateY(-130%);visibility:hidden;transition:transform .25s,visibility .25s;box-shadow:var(--shadow)}
+  .nav.is-open{transform:none;visibility:visible}
   .burger{display:block;margin-left:auto}
   .header-cta .btn{display:none}
   .header-in{gap:12px}

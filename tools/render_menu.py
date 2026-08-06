@@ -12,8 +12,8 @@ for m in menu:
 
 def price(n): return f"{n:,}".replace(",", " ") + " ₽"
 
-pills = ['<button class="pill is-active" data-cat="all">Все</button>']
-pills += [f'<button class="pill" data-cat="{html.escape(c)}">{html.escape(c)}</button>' for c in cats]
+pills = ['<button class="pill is-active" data-cat="all" aria-pressed="true">Все</button>']
+pills += [f'<button class="pill" data-cat="{html.escape(c)}" aria-pressed="false">{html.escape(c)}</button>' for c in cats]
 
 cards = []
 for m in menu:
@@ -24,7 +24,7 @@ for m in menu:
     cards.append(f'''<article class="dish" data-cat="{cat}">{img}<div class="dish-body"><h3>{name}</h3>{desc}<div class="dish-meta"><span>{m["weight"]}</span><b>{price(m["price"])}</b></div></div></article>''')
 
 doc = (ROOT/"index.html").read_text(encoding="utf-8")
-doc = re.sub(r'(<div class="pills" id="pills" role="tablist">).*?(</div>)', lambda mm: mm.group(1) + "".join(pills) + mm.group(2), doc, flags=re.S)
+doc = re.sub(r'(<div class="pills" id="pills">).*?(</div>)', lambda mm: mm.group(1) + "".join(pills) + mm.group(2), doc, flags=re.S)
 doc = re.sub(r'(<div class="dishes" id="dishes">).*?(</div>\s*</div>\s*</section>)', lambda mm: mm.group(1) + "\n" + "\n".join(cards) + "\n" + mm.group(2), doc, count=1, flags=re.S)
 (ROOT/"index.html").write_text(doc, encoding="utf-8")
 print(f"injected {len(cards)} cards, {len(pills)} pills")

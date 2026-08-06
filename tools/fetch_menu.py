@@ -77,8 +77,15 @@ def translit(s):
     s = "".join(table.get(c, c) for c in s.lower())
     return re.sub(r"-+","-", re.sub(r"[^a-z0-9]+","-", s)).strip("-")[:60]
 
+# Yandex Eda source data contains latin c/o inside Cyrillic words — normalize
+NAME_FIXES = {"cвинoй": "свиной"}
+
 def main():
     raw = fetch_all()
+    for p in raw:
+        for bad, good in NAME_FIXES.items():
+            p["name"]["origin"] = p["name"]["origin"].replace(bad, good)
+            if p.get("description"): p["description"] = p["description"].replace(bad, good)
     (ROOT/"data").mkdir(exist_ok=True); (ROOT/"assets"/"menu").mkdir(parents=True, exist_ok=True)
     menu, seen = [], set()
     for p in raw:

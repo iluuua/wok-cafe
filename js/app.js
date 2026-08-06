@@ -2,7 +2,10 @@
 const pills = document.querySelectorAll('.pill');
 const dishes = document.querySelectorAll('.dish');
 pills.forEach(p => p.addEventListener('click', () => {
-  pills.forEach(x => x.classList.toggle('is-active', x === p));
+  pills.forEach(x => {
+    x.classList.toggle('is-active', x === p);
+    x.setAttribute('aria-pressed', x === p);
+  });
   const cat = p.dataset.cat;
   dishes.forEach(d => d.hidden = cat !== 'all' && d.dataset.cat !== cat);
 }));
