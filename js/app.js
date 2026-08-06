@@ -1,15 +1,3 @@
-// Category filter
-const pills = document.querySelectorAll('.pill');
-const dishes = document.querySelectorAll('.dish');
-pills.forEach(p => p.addEventListener('click', () => {
-  pills.forEach(x => {
-    x.classList.toggle('is-active', x === p);
-    x.setAttribute('aria-pressed', x === p);
-  });
-  const cat = p.dataset.cat;
-  dishes.forEach(d => d.hidden = cat !== 'all' && d.dataset.cat !== cat);
-}));
-
 // Mobile nav
 const burger = document.getElementById('burger');
 const nav = document.getElementById('nav');
