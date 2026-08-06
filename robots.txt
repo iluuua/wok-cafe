@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://iluuua.github.io/wok-cafe/sitemap.xml
+Sitemap: https://wok-cafe.82-39-214-82.sslip.io/sitemap.xml
